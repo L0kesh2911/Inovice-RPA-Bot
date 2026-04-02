@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+data/inbox/*.pdf
+data/processed/*.pdf
+data/exceptions/*.pdf
+logs/

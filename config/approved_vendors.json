@@ -1,0 +1,10 @@
+[
+  {"vendor_name": "Acme Corp LLC", "vendor_code": "ACM001"},
+  {"vendor_name": "TechSupplies Inc", "vendor_code": "TSI002"},
+  {"vendor_name": "Global Logistics Co", "vendor_code": "GLC003"},
+  {"vendor_name": "Office Essentials Ltd", "vendor_code": "OEL004"},
+  {"vendor_name": "DataSystems Inc", "vendor_code": "DSI005"},
+  {"vendor_name": "CloudServices Corp", "vendor_code": "CSC006"},
+  {"vendor_name": "PrintMedia LLC", "vendor_code": "PML007"},
+  {"vendor_name": "SecuritySolutions Inc", "vendor_code": "SSI008"}
+]
