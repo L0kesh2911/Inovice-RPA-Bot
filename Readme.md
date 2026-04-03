@@ -258,6 +258,3 @@ Together these demonstrate a full-stack data professional capable of BI, data en
 
 ---
 
-## Resume Bullet
-
-> Built an intelligent invoice processing RPA bot using Python and Tesseract OCR that monitors folders for incoming PDFs, extracts and validates structured data via regex parsing, and auto-populates PostgreSQL — reducing processing time by 99.8% (8 min → 1.1s/invoice) and eliminating 100% of manual data entry errors across 30+ invoice formats.
